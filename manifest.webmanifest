@@ -1,0 +1,29 @@
+{
+  "name": "奶盖警长 · 第三位访客",
+  "short_name": "奶盖警长",
+  "description": "奶盖和李可被困在月亮湾，照相馆却登记了三位访客。切换角色、转动镜子、比对底片，找出第三位访客。",
+  "lang": "zh-CN",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141227",
+  "theme_color": "#141227",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
